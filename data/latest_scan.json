@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T11:24:52",
+  "generated_at": "2026-11-28T19:04:22",
   "date_start": "2026-11-26",
   "date_end": "2026-11-28",
   "company_count": 35,
-  "total_disclosures": 31,
+  "total_disclosures": 32,
   "total_findings": 2,
   "new_findings": 0,
   "unmatched_groups": [
@@ -343,7 +343,7 @@
       "seviye": "DÜŞÜK",
       "emoji": "🟡",
       "renk": "#ca8a04",
-      "taranan": 5,
+      "taranan": 6,
       "veri_hatasi": 0,
       "findings": [
         {
