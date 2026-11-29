@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T19:04:22",
-  "date_start": "2026-11-26",
-  "date_end": "2026-11-28",
+  "generated_at": "2026-11-29T00:46:25",
+  "date_start": "2026-11-27",
+  "date_end": "2026-11-29",
   "company_count": 35,
-  "total_disclosures": 32,
-  "total_findings": 2,
+  "total_disclosures": 21,
+  "total_findings": 1,
   "new_findings": 0,
   "unmatched_groups": [
     "EKOPARK",
@@ -42,7 +42,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -63,29 +63,14 @@
     {
       "hisse": "ALBTN",
       "sirket": "ALBAYRAK HAZIR BETON SANAYİ VE TİCARET A.Ş.",
-      "skor": 21.6,
-      "not": "C",
-      "seviye": "ORTA",
-      "emoji": "🟠",
-      "renk": "#ea580c",
-      "taranan": 2,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "ALBTN",
-          "sirket": "ALBAYRAK HAZIR BETON SANAYİ VE TİCARET A.Ş.",
-          "tarih": "26.11.2026 20:17",
-          "kategori": "İflas / Tasfiye / Konkordato",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Haber ve Söylentilere İlişkin Açıklama",
-          "ozet": "İsim Benzerliğine İlişkin Açıklama",
-          "gerekce": "'konkordato' ifadesi (bildirim tam metni)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1703098",
-          "bildirim_no": 1703098,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
@@ -187,7 +172,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -213,7 +198,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -239,7 +224,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -278,7 +263,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -343,7 +328,7 @@
       "seviye": "DÜŞÜK",
       "emoji": "🟡",
       "renk": "#ca8a04",
-      "taranan": 6,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -410,7 +395,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -488,7 +473,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
