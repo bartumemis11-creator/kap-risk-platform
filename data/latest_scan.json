@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T15:59:15",
-  "date_start": "2026-11-28",
-  "date_end": "2026-11-30",
+  "generated_at": "2026-12-01T06:38:53",
+  "date_start": "2026-11-29",
+  "date_end": "2026-12-01",
   "company_count": 35,
-  "total_disclosures": 16,
-  "total_findings": 3,
+  "total_disclosures": 19,
+  "total_findings": 4,
   "new_findings": 2,
   "unmatched_groups": [
     "EKOPARK",
@@ -224,7 +224,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -323,29 +323,14 @@
     {
       "hisse": "PASEU",
       "sirket": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
-      "skor": 7.2,
-      "not": "B",
-      "seviye": "DÜŞÜK",
-      "emoji": "🟡",
-      "renk": "#ca8a04",
-      "taranan": 3,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "PASEU",
-          "sirket": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
-          "tarih": "28.11.2026 00:32",
-          "kategori": "Piyasa Tedbirleri",
-          "siddet": "DÜŞÜK",
-          "agirlik": 3,
-          "baslik": "Sermaye Piyasası Kurulu Tedbir Kararı",
-          "ozet": "Sermaye Piyasası Kurulu Tedbir Kararı",
-          "gerekce": "'tedbir karari' ifadesi (başlık/özet)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1703474",
-          "bildirim_no": 1703474,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
@@ -442,14 +427,28 @@
     {
       "hisse": "VESBE",
       "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
-      "skor": 21.6,
+      "skor": 29.2,
       "not": "C",
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 1,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [
+        {
+          "hisse": "VESBE",
+          "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
+          "tarih": "30.11.2026 19:15",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kredi Derecelendirmesi",
+          "ozet": "Vestel Beyaz Eşya Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1703988",
+          "bildirim_no": 1703988,
+          "yeni": true
+        },
         {
           "hisse": "VESBE",
           "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
@@ -462,7 +461,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1703919",
           "bildirim_no": 1703919,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -470,14 +469,28 @@
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 21.6,
+      "skor": 29.2,
       "not": "C",
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 1,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [
+        {
+          "hisse": "VESTL",
+          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+          "tarih": "30.11.2026 19:19",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Özel Durum Açıklaması (Genel)",
+          "ozet": "Vestel Elektronik Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1703990",
+          "bildirim_no": 1703990,
+          "yeni": true
+        },
         {
           "hisse": "VESTL",
           "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
@@ -490,7 +503,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1703922",
           "bildirim_no": 1703922,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
