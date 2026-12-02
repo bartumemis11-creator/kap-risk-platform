@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T06:38:53",
-  "date_start": "2026-11-29",
-  "date_end": "2026-12-01",
+  "generated_at": "2026-12-02T04:01:11",
+  "date_start": "2026-11-30",
+  "date_end": "2026-12-02",
   "company_count": 35,
-  "total_disclosures": 19,
-  "total_findings": 4,
+  "total_disclosures": 32,
+  "total_findings": 6,
   "new_findings": 2,
   "unmatched_groups": [
     "EKOPARK",
@@ -224,7 +224,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -328,7 +328,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -354,7 +354,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -447,7 +447,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1703988",
           "bildirim_no": 1703988,
-          "yeni": true
+          "yeni": false
         },
         {
           "hisse": "VESBE",
@@ -469,14 +469,28 @@
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 29.2,
+      "skor": 36.7,
       "not": "C",
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 4,
+      "taranan": 6,
       "veri_hatasi": 0,
       "findings": [
+        {
+          "hisse": "VESTL",
+          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+          "tarih": "01.12.2026 14:44",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kredi Derecelendirmesi",
+          "ozet": "Vestel Elektronik Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1704462",
+          "bildirim_no": 1704462,
+          "yeni": true
+        },
         {
           "hisse": "VESTL",
           "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
@@ -489,7 +503,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1703990",
           "bildirim_no": 1703990,
-          "yeni": true
+          "yeni": false
         },
         {
           "hisse": "VESTL",
@@ -516,7 +530,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 5,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -524,14 +538,29 @@
     {
       "hisse": "ZOREN",
       "sirket": "ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "ZOREN",
+          "sirket": "ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.",
+          "tarih": "01.12.2026 19:31",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kredi Derecelendirmesi",
+          "ozet": "Fitch Ratings Kredi Derecelendirme Notu",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (d seviyesi, default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1704884",
+          "bildirim_no": 1704884,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
