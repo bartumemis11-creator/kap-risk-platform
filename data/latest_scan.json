@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T04:01:11",
-  "date_start": "2026-11-30",
-  "date_end": "2026-12-02",
+  "generated_at": "2026-12-03T03:40:35",
+  "date_start": "2026-12-01",
+  "date_end": "2026-12-03",
   "company_count": 35,
-  "total_disclosures": 32,
-  "total_findings": 6,
-  "new_findings": 2,
+  "total_disclosures": 27,
+  "total_findings": 5,
+  "new_findings": 3,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -42,7 +42,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -89,14 +89,29 @@
     {
       "hisse": "DGGYO",
       "sirket": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 9.6,
+      "not": "B",
+      "seviye": "DÜŞÜK",
+      "emoji": "🟡",
+      "renk": "#ca8a04",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "DGGYO",
+          "sirket": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "tarih": "02.12.2026 18:49",
+          "kategori": "Önemli Dava / Tahkim",
+          "siddet": "DÜŞÜK",
+          "agirlik": 4,
+          "baslik": "Ortaklık Aleyhine Dava Açılması veya Davaya İlişkin Gelişmeler",
+          "ozet": "Şirketimizce, DGGYO Paylarının Satın Alınmasının İptaline İlişkin Dava Açılması -Güncelleme",
+          "gerekce": "'dava acil' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1705652",
+          "bildirim_no": 1705652,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -115,14 +130,29 @@
     {
       "hisse": "DOAS",
       "sirket": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 9.6,
+      "not": "B",
+      "seviye": "DÜŞÜK",
+      "emoji": "🟡",
+      "renk": "#ca8a04",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "DOAS",
+          "sirket": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+          "tarih": "02.12.2026 18:49",
+          "kategori": "Önemli Dava / Tahkim",
+          "siddet": "DÜŞÜK",
+          "agirlik": 4,
+          "baslik": "Ortaklık Aleyhine Dava Açılması veya Davaya İlişkin Gelişmeler",
+          "ozet": "Şirketimizce, DGGYO Paylarının Satın Alınmasının İptaline İlişkin Dava Açılması -Güncelleme",
+          "gerekce": "'dava acil' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1705652",
+          "bildirim_no": 1705652,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -159,7 +189,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -211,7 +241,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -263,7 +293,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -302,7 +332,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -315,7 +345,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -341,7 +371,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -367,7 +397,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -393,7 +423,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -427,54 +457,25 @@
     {
       "hisse": "VESBE",
       "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
-      "skor": 29.2,
-      "not": "C",
-      "seviye": "ORTA",
-      "emoji": "🟠",
-      "renk": "#ea580c",
-      "taranan": 2,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 0,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "VESBE",
-          "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
-          "tarih": "30.11.2026 19:15",
-          "kategori": "Kredi Notu Kötüleşmesi",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Kredi Derecelendirmesi",
-          "ozet": "Vestel Beyaz Eşya Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında",
-          "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1703988",
-          "bildirim_no": 1703988,
-          "yeni": false
-        },
-        {
-          "hisse": "VESBE",
-          "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
-          "tarih": "30.11.2026 18:16",
-          "kategori": "Kredi Notu Kötüleşmesi",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Kredi Derecelendirmesi",
-          "ozet": "KREDİ DERECELENDİRME BİLDİRİMİ",
-          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1703919",
-          "bildirim_no": 1703919,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 36.7,
+      "skor": 21.6,
       "not": "C",
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 6,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -489,34 +490,6 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1704462",
           "bildirim_no": 1704462,
-          "yeni": true
-        },
-        {
-          "hisse": "VESTL",
-          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-          "tarih": "30.11.2026 19:19",
-          "kategori": "Kredi Notu Kötüleşmesi",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Özel Durum Açıklaması (Genel)",
-          "ozet": "Vestel Elektronik Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında",
-          "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1703990",
-          "bildirim_no": 1703990,
-          "yeni": false
-        },
-        {
-          "hisse": "VESTL",
-          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-          "tarih": "30.11.2026 18:17",
-          "kategori": "Kredi Notu Kötüleşmesi",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Kredi Derecelendirmesi",
-          "ozet": "KREDİ DERECELENDİRME BİLDİRİMİ",
-          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1703922",
-          "bildirim_no": 1703922,
           "yeni": false
         }
       ],
@@ -525,14 +498,29 @@
     {
       "hisse": "YKBNK",
       "sirket": "YAPI VE KREDİ BANKASI A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 5,
+      "skor": 9.6,
+      "not": "B",
+      "seviye": "DÜŞÜK",
+      "emoji": "🟡",
+      "renk": "#ca8a04",
+      "taranan": 6,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "YKBNK",
+          "sirket": "YAPI VE KREDİ BANKASI A.Ş.",
+          "tarih": "02.12.2026 18:44",
+          "kategori": "Varlık Satışı / Nakit Yaratma",
+          "siddet": "DÜŞÜK",
+          "agirlik": 4,
+          "baslik": "Finansal Duran Varlık Satışı",
+          "ozet": "Yapı Kredi Portföy Yönetimi A.Ş. paylarının satışının tamamlanması ve Azimut Portföy Yönetimi ve Yapı Kredi Portföy Yönetimi A.Ş. ile Dağıtım Sözleşmesi imzalanması",
+          "gerekce": "'duran varlik satis' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1705648",
+          "bildirim_no": 1705648,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -558,7 +546,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (d seviyesi, default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1704884",
           "bildirim_no": 1704884,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
