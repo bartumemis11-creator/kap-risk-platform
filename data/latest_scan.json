@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T03:40:35",
-  "date_start": "2026-12-01",
-  "date_end": "2026-12-03",
+  "generated_at": "2026-12-04T05:00:32",
+  "date_start": "2026-12-02",
+  "date_end": "2026-12-04",
   "company_count": 35,
-  "total_disclosures": 27,
-  "total_findings": 5,
-  "new_findings": 3,
+  "total_disclosures": 37,
+  "total_findings": 4,
+  "new_findings": 1,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -55,7 +55,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -68,7 +68,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -109,7 +109,7 @@
           "gerekce": "'dava acil' ifadesi (başlık/özet)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1705652",
           "bildirim_no": 1705652,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -150,7 +150,7 @@
           "gerekce": "'dava acil' ifadesi (başlık/özet)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1705652",
           "bildirim_no": 1705652,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -189,7 +189,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -215,7 +215,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -254,7 +254,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -332,7 +332,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -358,7 +358,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -371,7 +371,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -397,7 +397,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -410,7 +410,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -423,7 +423,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -470,27 +470,27 @@
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 21.6,
-      "not": "C",
-      "seviye": "ORTA",
-      "emoji": "🟠",
-      "renk": "#ea580c",
+      "skor": 9.6,
+      "not": "B",
+      "seviye": "DÜŞÜK",
+      "emoji": "🟡",
+      "renk": "#ca8a04",
       "taranan": 3,
       "veri_hatasi": 0,
       "findings": [
         {
           "hisse": "VESTL",
           "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-          "tarih": "01.12.2026 14:44",
-          "kategori": "Kredi Notu Kötüleşmesi",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Kredi Derecelendirmesi",
-          "ozet": "Vestel Elektronik Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında",
-          "gerekce": "olumsuz not aksiyonu tespit edildi (negatif, default)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1704462",
-          "bildirim_no": 1704462,
-          "yeni": false
+          "tarih": "03.12.2026 18:37",
+          "kategori": "Varlık Satışı / Nakit Yaratma",
+          "siddet": "DÜŞÜK",
+          "agirlik": 4,
+          "baslik": "Finansal Duran Varlık Satışı",
+          "ozet": "Türkiye'nin Otomobili Girişim Grubu Sanayi ve Ticaret AŞ paylarının satışının tamamlanması",
+          "gerekce": "'duran varlik satis' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1706294",
+          "bildirim_no": 1706294,
+          "yeni": true
         }
       ],
       "improvements": []
@@ -503,7 +503,7 @@
       "seviye": "DÜŞÜK",
       "emoji": "🟡",
       "renk": "#ca8a04",
-      "taranan": 6,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -518,7 +518,7 @@
           "gerekce": "'duran varlik satis' ifadesi (başlık/özet)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1705648",
           "bildirim_no": 1705648,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -526,29 +526,14 @@
     {
       "hisse": "ZOREN",
       "sirket": "ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.",
-      "skor": 21.6,
-      "not": "C",
-      "seviye": "ORTA",
-      "emoji": "🟠",
-      "renk": "#ea580c",
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
       "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "ZOREN",
-          "sirket": "ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.",
-          "tarih": "01.12.2026 19:31",
-          "kategori": "Kredi Notu Kötüleşmesi",
-          "siddet": "KRİTİK",
-          "agirlik": 9,
-          "baslik": "Kredi Derecelendirmesi",
-          "ozet": "Fitch Ratings Kredi Derecelendirme Notu",
-          "gerekce": "olumsuz not aksiyonu tespit edildi (d seviyesi, default)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1704884",
-          "bildirim_no": 1704884,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
