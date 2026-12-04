@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T14:01:13",
+  "generated_at": "2026-12-04T21:57:29",
   "date_start": "2026-12-02",
   "date_end": "2026-12-04",
   "company_count": 35,
-  "total_disclosures": 45,
-  "total_findings": 4,
-  "new_findings": 0,
+  "total_disclosures": 55,
+  "total_findings": 5,
+  "new_findings": 1,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -68,7 +68,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 6,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -254,7 +254,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -262,14 +262,29 @@
     {
       "hisse": "KONTR",
       "sirket": "KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 24.0,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "KONTR",
+          "sirket": "KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş.",
+          "tarih": "04.12.2026 17:54",
+          "kategori": "Temerrüt / Ödeme Performansı",
+          "siddet": "KRİTİK",
+          "agirlik": 10,
+          "baslik": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
+          "ozet": "Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi",
+          "gerekce": "'gerceklesmeyen itfa' ifadesi (başlık/özet) — BIST/SPK piyasa duyurusu",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1706928",
+          "bildirim_no": 1706928,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -293,7 +308,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -332,7 +347,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -475,7 +490,7 @@
       "seviye": "DÜŞÜK",
       "emoji": "🟡",
       "renk": "#ca8a04",
-      "taranan": 4,
+      "taranan": 5,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -531,7 +546,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
