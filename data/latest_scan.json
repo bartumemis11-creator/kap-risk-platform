@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T21:57:29",
-  "date_start": "2026-12-02",
-  "date_end": "2026-12-04",
+  "generated_at": "2026-12-05T03:26:03",
+  "date_start": "2026-12-03",
+  "date_end": "2026-12-05",
   "company_count": 35,
-  "total_disclosures": 55,
-  "total_findings": 5,
-  "new_findings": 1,
+  "total_disclosures": 41,
+  "total_findings": 2,
+  "new_findings": 0,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -55,7 +55,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -89,29 +89,14 @@
     {
       "hisse": "DGGYO",
       "sirket": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "skor": 9.6,
-      "not": "B",
-      "seviye": "DÜŞÜK",
-      "emoji": "🟡",
-      "renk": "#ca8a04",
-      "taranan": 1,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 0,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "DGGYO",
-          "sirket": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "tarih": "02.12.2026 18:49",
-          "kategori": "Önemli Dava / Tahkim",
-          "siddet": "DÜŞÜK",
-          "agirlik": 4,
-          "baslik": "Ortaklık Aleyhine Dava Açılması veya Davaya İlişkin Gelişmeler",
-          "ozet": "Şirketimizce, DGGYO Paylarının Satın Alınmasının İptaline İlişkin Dava Açılması -Güncelleme",
-          "gerekce": "'dava acil' ifadesi (başlık/özet)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1705652",
-          "bildirim_no": 1705652,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
@@ -130,29 +115,14 @@
     {
       "hisse": "DOAS",
       "sirket": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
-      "skor": 9.6,
-      "not": "B",
-      "seviye": "DÜŞÜK",
-      "emoji": "🟡",
-      "renk": "#ca8a04",
-      "taranan": 1,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 0,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "DOAS",
-          "sirket": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
-          "tarih": "02.12.2026 18:49",
-          "kategori": "Önemli Dava / Tahkim",
-          "siddet": "DÜŞÜK",
-          "agirlik": 4,
-          "baslik": "Ortaklık Aleyhine Dava Açılması veya Davaya İlişkin Gelişmeler",
-          "ozet": "Şirketimizce, DGGYO Paylarının Satın Alınmasının İptaline İlişkin Dava Açılması -Güncelleme",
-          "gerekce": "'dava acil' ifadesi (başlık/özet)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1705652",
-          "bildirim_no": 1705652,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
@@ -254,7 +224,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -282,7 +252,7 @@
           "gerekce": "'gerceklesmeyen itfa' ifadesi (başlık/özet) — BIST/SPK piyasa duyurusu",
           "link": "https://www.kap.org.tr/tr/Bildirim/1706928",
           "bildirim_no": 1706928,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -347,7 +317,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -360,7 +330,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -373,7 +343,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 5,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -386,7 +356,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -412,7 +382,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -490,7 +460,7 @@
       "seviye": "DÜŞÜK",
       "emoji": "🟡",
       "renk": "#ca8a04",
-      "taranan": 5,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -513,29 +483,14 @@
     {
       "hisse": "YKBNK",
       "sirket": "YAPI VE KREDİ BANKASI A.Ş.",
-      "skor": 9.6,
-      "not": "B",
-      "seviye": "DÜŞÜK",
-      "emoji": "🟡",
-      "renk": "#ca8a04",
-      "taranan": 2,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 0,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "YKBNK",
-          "sirket": "YAPI VE KREDİ BANKASI A.Ş.",
-          "tarih": "02.12.2026 18:44",
-          "kategori": "Varlık Satışı / Nakit Yaratma",
-          "siddet": "DÜŞÜK",
-          "agirlik": 4,
-          "baslik": "Finansal Duran Varlık Satışı",
-          "ozet": "Yapı Kredi Portföy Yönetimi A.Ş. paylarının satışının tamamlanması ve Azimut Portföy Yönetimi ve Yapı Kredi Portföy Yönetimi A.Ş. ile Dağıtım Sözleşmesi imzalanması",
-          "gerekce": "'duran varlik satis' ifadesi (başlık/özet)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1705648",
-          "bildirim_no": 1705648,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
