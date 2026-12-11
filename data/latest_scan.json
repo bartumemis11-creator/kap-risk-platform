@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T04:11:02",
+  "generated_at": "2026-12-11T21:14:57",
   "date_start": "2026-12-09",
   "date_end": "2026-12-11",
   "company_count": 35,
-  "total_disclosures": 23,
-  "total_findings": 3,
-  "new_findings": 3,
+  "total_disclosures": 38,
+  "total_findings": 5,
+  "new_findings": 2,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -55,7 +55,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -89,14 +89,29 @@
     {
       "hisse": "DGGYO",
       "sirket": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 2,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "DGGYO",
+          "sirket": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "tarih": "11.12.2026 10:11",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
+          "ozet": "Kurumsal Yönetim Sözleşmesi İmzalanması Hk.",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1710256",
+          "bildirim_no": 1710256,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -115,14 +130,29 @@
     {
       "hisse": "DOAS",
       "sirket": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 1,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "DOAS",
+          "sirket": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+          "tarih": "11.12.2026 12:30",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
+          "ozet": "Kurumsal Yönetim İlkelerine Uyum Derecelendirme Raporu",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1710341",
+          "bildirim_no": 1710341,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -172,7 +202,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -213,7 +243,7 @@
           "gerekce": "'istifa' ifadesi (başlık/özet)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1710008",
           "bildirim_no": 1710008,
-          "yeni": true
+          "yeni": false
         },
         {
           "hisse": "GSRAY",
@@ -227,7 +257,7 @@
           "gerekce": "'olumsuz gorus' ifadesi (bildirim tam metni)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1709944",
           "bildirim_no": 1709944,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -240,7 +270,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -253,7 +283,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -266,7 +296,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -292,7 +322,7 @@
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 3,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -307,7 +337,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1710147",
           "bildirim_no": 1710147,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -385,7 +415,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -424,7 +454,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -515,7 +545,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 6,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
