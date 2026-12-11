@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T10:39:28",
-  "date_start": "2026-12-08",
-  "date_end": "2026-12-10",
+  "generated_at": "2026-12-11T04:11:02",
+  "date_start": "2026-12-09",
+  "date_end": "2026-12-11",
   "company_count": 35,
-  "total_disclosures": 32,
-  "total_findings": 0,
-  "new_findings": 0,
+  "total_disclosures": 23,
+  "total_findings": 3,
+  "new_findings": 3,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -42,7 +42,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -55,7 +55,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -193,14 +193,43 @@
     {
       "hisse": "GSRAY",
       "sirket": "GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 28.8,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 2,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "GSRAY",
+          "sirket": "GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.",
+          "tarih": "10.12.2026 17:00",
+          "kategori": "Yönetim / Genel Kurul Riski",
+          "siddet": "ORTA",
+          "agirlik": 5,
+          "baslik": "Özel Durum Açıklaması (Genel)",
+          "ozet": "Yönetim Kurulu İstifası Hakkında",
+          "gerekce": "'istifa' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1710008",
+          "bildirim_no": 1710008,
+          "yeni": true
+        },
+        {
+          "hisse": "GSRAY",
+          "sirket": "GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.",
+          "tarih": "10.12.2026 16:08",
+          "kategori": "Denetçi Görüşü / Süreklilik Şüphesi",
+          "siddet": "YÜKSEK",
+          "agirlik": 7,
+          "baslik": "Özel Durum Açıklaması (Genel)",
+          "ozet": "Bağımsız Yönetim Kurulu Üye Adayının Uygunluğuna İlişkin SPK Onayı Hakkında",
+          "gerekce": "'olumsuz gorus' ifadesi (bildirim tam metni)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1709944",
+          "bildirim_no": 1709944,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -258,14 +287,29 @@
     {
       "hisse": "LMKDC",
       "sirket": "LİMAK DOĞU ANADOLU ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
       "taranan": 3,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "LMKDC",
+          "sirket": "LİMAK DOĞU ANADOLU ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+          "tarih": "10.12.2026 18:40",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
+          "ozet": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi Sözleşmesi İmzalanması Hakkında",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1710147",
+          "bildirim_no": 1710147,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -302,7 +346,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 8,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -328,7 +372,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -354,7 +398,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -367,7 +411,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -380,7 +424,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -393,7 +437,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -471,7 +515,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 5,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
