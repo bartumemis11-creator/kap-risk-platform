@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T21:14:57",
-  "date_start": "2026-12-09",
-  "date_end": "2026-12-11",
+  "generated_at": "2026-12-12T11:21:10",
+  "date_start": "2026-12-10",
+  "date_end": "2026-12-12",
   "company_count": 35,
-  "total_disclosures": 38,
+  "total_disclosures": 30,
   "total_findings": 5,
-  "new_findings": 2,
+  "new_findings": 0,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -42,7 +42,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -109,7 +109,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1710256",
           "bildirim_no": 1710256,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -150,7 +150,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1710341",
           "bildirim_no": 1710341,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -322,7 +322,7 @@
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 4,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -402,7 +402,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -415,7 +415,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -532,7 +532,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 0,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -545,7 +545,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 6,
+      "taranan": 5,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
