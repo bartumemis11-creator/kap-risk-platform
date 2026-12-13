@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T03:09:03",
+  "generated_at": "2026-12-13T18:14:30",
   "date_start": "2026-12-11",
   "date_end": "2026-12-13",
   "company_count": 35,
-  "total_disclosures": 15,
+  "total_disclosures": 16,
   "total_findings": 2,
   "new_findings": 0,
   "unmatched_groups": [
@@ -358,7 +358,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
