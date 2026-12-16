@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T05:30:36",
-  "date_start": "2026-12-13",
-  "date_end": "2026-12-15",
+  "generated_at": "2026-12-16T01:29:59",
+  "date_start": "2026-12-14",
+  "date_end": "2026-12-16",
   "company_count": 35,
-  "total_disclosures": 18,
-  "total_findings": 0,
-  "new_findings": 0,
+  "total_disclosures": 22,
+  "total_findings": 1,
+  "new_findings": 1,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -328,7 +328,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -380,7 +380,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -440,14 +440,29 @@
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 2,
+      "skor": 24.0,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 4,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "VESTL",
+          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+          "tarih": "15.12.2026 19:57",
+          "kategori": "İflas / Tasfiye / Konkordato",
+          "siddet": "KRİTİK",
+          "agirlik": 10,
+          "baslik": "Özel Durum Açıklaması (Genel)",
+          "ozet": "Gruppo Industriale Vesit S.p.A.?nın gönüllü tasfiye sürecinin başlatılması hakkında alınan karar",
+          "gerekce": "'tasfiye sureci' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1712021",
+          "bildirim_no": 1712021,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
