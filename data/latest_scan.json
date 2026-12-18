@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T23:47:14",
-  "date_start": "2026-12-15",
-  "date_end": "2026-12-17",
+  "generated_at": "2026-12-18T04:05:21",
+  "date_start": "2026-12-16",
+  "date_end": "2026-12-18",
   "company_count": 35,
-  "total_disclosures": 31,
-  "total_findings": 1,
+  "total_disclosures": 26,
+  "total_findings": 0,
   "new_findings": 0,
   "unmatched_groups": [
     "EKOPARK",
@@ -328,7 +328,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 6,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -380,7 +380,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 3,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -440,29 +440,14 @@
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 24.0,
-      "not": "C",
-      "seviye": "ORTA",
-      "emoji": "🟠",
-      "renk": "#ea580c",
-      "taranan": 6,
+      "skor": 0.0,
+      "not": "A",
+      "seviye": "TEMİZ",
+      "emoji": "🟢",
+      "renk": "#16a34a",
+      "taranan": 4,
       "veri_hatasi": 0,
-      "findings": [
-        {
-          "hisse": "VESTL",
-          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-          "tarih": "15.12.2026 19:57",
-          "kategori": "İflas / Tasfiye / Konkordato",
-          "siddet": "KRİTİK",
-          "agirlik": 10,
-          "baslik": "Özel Durum Açıklaması (Genel)",
-          "ozet": "Gruppo Industriale Vesit S.p.A.?nın gönüllü tasfiye sürecinin başlatılması hakkında alınan karar",
-          "gerekce": "'tasfiye sureci' ifadesi (başlık/özet)",
-          "link": "https://www.kap.org.tr/tr/Bildirim/1712021",
-          "bildirim_no": 1712021,
-          "yeni": false
-        }
-      ],
+      "findings": [],
       "improvements": []
     },
     {
