@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T01:14:05",
+  "generated_at": "2026-12-23T07:40:10",
   "date_start": "2026-12-21",
   "date_end": "2026-12-23",
   "company_count": 35,
-  "total_disclosures": 26,
+  "total_disclosures": 28,
   "total_findings": 0,
   "new_findings": 0,
   "unmatched_groups": [
@@ -419,7 +419,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -445,7 +445,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
