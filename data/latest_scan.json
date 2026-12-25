@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T08:38:34",
+  "generated_at": "2026-12-25T16:16:22",
   "date_start": "2026-12-23",
   "date_end": "2026-12-25",
   "company_count": 35,
-  "total_disclosures": 41,
-  "total_findings": 2,
-  "new_findings": 0,
+  "total_disclosures": 52,
+  "total_findings": 4,
+  "new_findings": 2,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -42,7 +42,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -172,7 +172,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -384,7 +384,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 3,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -470,27 +470,57 @@
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 1,
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 2,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "VESTL",
+          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+          "tarih": "25.12.2026 18:46",
+          "kategori": "Yakın İzleme / Kotasyon Riski",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "VİOP Diğer Duyurular",
+          "ozet": "ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarına ait Sözleşmelerin İşleme Açılmaması Hk.",
+          "gerekce": "'isleme acilmamas' ifadesi (başlık/özet) — BIST/SPK piyasa duyurusu",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1717473",
+          "bildirim_no": 1717473,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
       "hisse": "YKBNK",
       "sirket": "YAPI VE KREDİ BANKASI A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 7,
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 10,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "YKBNK",
+          "sirket": "YAPI VE KREDİ BANKASI A.Ş.",
+          "tarih": "25.12.2026 14:45",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
+          "ozet": "Kurumsal Yönetim Derecelendirme Notu",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1717248",
+          "bildirim_no": 1717248,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -501,7 +531,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 4,
+      "taranan": 6,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
