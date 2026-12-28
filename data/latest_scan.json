@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T07:46:01",
+  "generated_at": "2026-12-28T18:37:39",
   "date_start": "2026-12-26",
   "date_end": "2026-12-28",
   "company_count": 35,
-  "total_disclosures": 9,
-  "total_findings": 1,
-  "new_findings": 1,
+  "total_disclosures": 30,
+  "total_findings": 4,
+  "new_findings": 3,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -42,7 +42,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -94,7 +94,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -120,7 +120,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -185,7 +185,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -198,7 +198,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -224,7 +224,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 1,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -328,7 +328,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 1,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
@@ -388,14 +388,29 @@
     {
       "hisse": "TUPRS",
       "sirket": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 0,
+      "skor": 21.6,
+      "not": "C",
+      "seviye": "ORTA",
+      "emoji": "🟠",
+      "renk": "#ea580c",
+      "taranan": 4,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "TUPRS",
+          "sirket": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
+          "tarih": "28.12.2026 18:15",
+          "kategori": "Kredi Notu Kötüleşmesi",
+          "siddet": "KRİTİK",
+          "agirlik": 9,
+          "baslik": "Kredi Derecelendirmesi",
+          "ozet": "KREDİ DERECELENDİRME BİLDİRİMİ",
+          "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1718208",
+          "bildirim_no": 1718208,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -427,27 +442,57 @@
     {
       "hisse": "VESBE",
       "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 1,
+      "skor": 19.2,
+      "not": "B",
+      "seviye": "DÜŞÜK",
+      "emoji": "🟡",
+      "renk": "#ca8a04",
+      "taranan": 2,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "VESBE",
+          "sirket": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
+          "tarih": "28.12.2026 14:31",
+          "kategori": "Finansal Yeniden Yapılandırma",
+          "siddet": "YÜKSEK",
+          "agirlik": 8,
+          "baslik": "Özel Durum Açıklaması",
+          "ozet": "Finansal Yeniden Yapılandırma Müzakerelerinin Tamamlanması Hakkında",
+          "gerekce": "'finansal yeniden yapilandirma' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1717787",
+          "bildirim_no": 1717787,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
       "hisse": "VESTL",
       "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "skor": 0.0,
-      "not": "A",
-      "seviye": "TEMİZ",
-      "emoji": "🟢",
-      "renk": "#16a34a",
-      "taranan": 2,
+      "skor": 19.2,
+      "not": "B",
+      "seviye": "DÜŞÜK",
+      "emoji": "🟡",
+      "renk": "#ca8a04",
+      "taranan": 4,
       "veri_hatasi": 0,
-      "findings": [],
+      "findings": [
+        {
+          "hisse": "VESTL",
+          "sirket": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+          "tarih": "28.12.2026 14:31",
+          "kategori": "Finansal Yeniden Yapılandırma",
+          "siddet": "YÜKSEK",
+          "agirlik": 8,
+          "baslik": "Özel Durum Açıklaması",
+          "ozet": "Finansal Yeniden Yapılandırma Müzakerelerinin Tamamlanması Hakkında",
+          "gerekce": "'finansal yeniden yapilandirma' ifadesi (başlık/özet)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1717787",
+          "bildirim_no": 1717787,
+          "yeni": true
+        }
+      ],
       "improvements": []
     },
     {
@@ -458,7 +503,7 @@
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 1,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -473,7 +518,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1717602",
           "bildirim_no": 1717602,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -486,7 +531,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 0,
+      "taranan": 2,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
