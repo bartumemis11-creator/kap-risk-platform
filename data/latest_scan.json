@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T18:37:39",
-  "date_start": "2026-12-26",
-  "date_end": "2026-12-28",
+  "generated_at": "2026-12-29T02:11:41",
+  "date_start": "2026-12-27",
+  "date_end": "2026-12-29",
   "company_count": 35,
   "total_disclosures": 30,
   "total_findings": 4,
-  "new_findings": 3,
+  "new_findings": 0,
   "unmatched_groups": [
     "EKOPARK",
     "ROKETSAN",
@@ -408,7 +408,7 @@
           "gerekce": "olumsuz not aksiyonu tespit edildi (default)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1718208",
           "bildirim_no": 1718208,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -462,7 +462,7 @@
           "gerekce": "'finansal yeniden yapilandirma' ifadesi (başlık/özet)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1717787",
           "bildirim_no": 1717787,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
@@ -490,7 +490,7 @@
           "gerekce": "'finansal yeniden yapilandirma' ifadesi (başlık/özet)",
           "link": "https://www.kap.org.tr/tr/Bildirim/1717787",
           "bildirim_no": 1717787,
-          "yeni": true
+          "yeni": false
         }
       ],
       "improvements": []
