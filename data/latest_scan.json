@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T16:01:19",
+  "generated_at": "2026-12-31T21:50:13",
   "date_start": "2026-12-29",
   "date_end": "2026-12-31",
   "company_count": 35,
-  "total_disclosures": 46,
+  "total_disclosures": 53,
   "total_findings": 3,
   "new_findings": 0,
   "unmatched_groups": [
@@ -224,7 +224,7 @@
       "seviye": "ORTA",
       "emoji": "🟠",
       "renk": "#ea580c",
-      "taranan": 2,
+      "taranan": 4,
       "veri_hatasi": 0,
       "findings": [
         {
@@ -242,7 +242,22 @@
           "yeni": false
         }
       ],
-      "improvements": []
+      "improvements": [
+        {
+          "hisse": "KLYPV",
+          "sirket": "KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş.",
+          "tarih": "31.12.2026 23:00",
+          "kategori": "Yönetim / Genel Kurul Riski",
+          "siddet": "İYİLEŞME",
+          "agirlik": 0,
+          "baslik": "Özel Durum Açıklaması",
+          "ozet": "Yönetim Kurulu ve Komite Üyeliklerinde Değişiklik Hk.",
+          "gerekce": "olumlu yönlü gelişme ('gorevinden ayril' bağlamında kaldırma/çıkarma/lehte sonuç ifadesi)",
+          "link": "https://www.kap.org.tr/tr/Bildirim/1720526",
+          "bildirim_no": 1720526,
+          "yeni": false
+        }
+      ]
     },
     {
       "hisse": "KONTR",
@@ -398,7 +413,7 @@
       "seviye": "TEMİZ",
       "emoji": "🟢",
       "renk": "#16a34a",
-      "taranan": 2,
+      "taranan": 7,
       "veri_hatasi": 0,
       "findings": [],
       "improvements": []
